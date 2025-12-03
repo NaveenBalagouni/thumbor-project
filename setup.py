@@ -51,6 +51,7 @@ TESTS_REQUIREMENTS = [
 
 OPENCV_REQUIREMENTS = [
     "opencv-python-headless==4.*,>=4.9.0.80",
+    # numpy>=1.16.1 required for CVE-2019-6446 security fix (pickle deserialization)
     "numpy==1.*,>=1.26.3",
 ]
 
